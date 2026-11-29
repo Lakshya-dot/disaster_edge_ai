@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/
+ground_data/
+*.db
+*.pt
+*.mp4
+*.avi
+*.tlog
