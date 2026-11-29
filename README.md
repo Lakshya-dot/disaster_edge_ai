@@ -1,8 +1,7 @@
 # Adaptive-Compute Edge AI for Energy-Efficient Disaster Response & Survivor Localisation
 
 **Course:** `23RAI305` — Introduction to Drones  
-**Faculty:** Dr. Prashanth B.N  
-**Team:** Dhruthi (`BL.EN.U4RAE24059`), Lakshya Yarlagadda (`BL.EN.U4RAE24063`), Eshaan Sai (`BL.EN.U4RAE24064`), Sai Kiran (`BL.EN.U4RAE24069`)
+ Lakshya Yarlagadda (`BL.EN.U4RAE24063`)
 
 ---
 
